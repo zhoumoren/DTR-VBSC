@@ -1,6 +1,6 @@
 # DTR-VBSC
 
-**Dual-Topology Relational Network for Vector Building Shape Classification**
+**A Dual-Topology Relational Network for Vector Building Shape Classification**
 
 A graph neural network for classifying vector building footprints (polygons)
 by shape. Each building polygon is modeled as a graph over its vertices, and
